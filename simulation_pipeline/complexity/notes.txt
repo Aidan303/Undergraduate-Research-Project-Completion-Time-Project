@@ -1,0 +1,26 @@
+
+Difference between pert and all methods, independent Y's to pert X, start with triangular activity distro, then test other distros
+Maybe set divisor to decimal so we can talk about everthing as multipliers in Noa's table, or call them scalars
+Cluster analysis
+
+
+Page 79, set up right skew left skew, symetirc, scenarios
+
+9 scenarios, compare method acorss scenarios
+
+Rerun simulation, capture durations of each activity in a given network. Determine if an activity
+is critical or not. Then for each activity we find if the duration was more or less than ML duration
+Set 3X3 matrix, for each scenario determine if simulated project completion is more or less than
+planned duration, confirm with book matrix values, then for each scenario determine which method
+had the best performance
+
+Alternatively, for a given network, break complexity measures into either categorical splits, or keep
+continuous. Then for each different value of the metric determine which method performs best.
+This will lead to 4 different metric values for each of the sets in the data. 
+
+Set 1. 9 different SP values
+Set 2.1. 4 different AD values at low SP
+Set 2.2. 4 different AD values at mid SP
+Continues for LA, and TF at low mid and high SP
+Determine which metrics lead to changes, are there combos that matter
+
